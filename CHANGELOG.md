@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 (2026-12-13)
+
+- More Brazilian titles for occupations, as job ads and CVs write them (a second pass, checked and
+  reviewed the same way); a second attempt for the concepts that kept ESCO's European Portuguese;
+  Brazilian names for the skill groups. The search-layer figures come from a new test whose
+  wording neither CBO nor COBRA chose.
+
 ## 0.1.2 (2026-12-13)
 
 - One preferred label per concept: one occupation and four skills that shared their preferred label
@@ -16,8 +23,8 @@
 First release.
 
 - ESCO v1.2.1's 3,039 occupations and 13,939 skills with Brazilian Portuguese labels:
-  2,762 occupations and 12,536 skills with a Brazilian preferred label, the rest marked
+  2,921 occupations and 13,666 skills with a Brazilian preferred label, the rest marked
   `esco-pt-PT`.
-- Feminine forms for 1,888 occupations; formal titles for 107 concepts, market terms kept as
+- Feminine forms for 1,930 occupations; formal titles for 107 concepts, market terms kept as
   alternatives.
 - CBO 2002 codes for 2,571 occupations, codes only.
