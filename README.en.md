@@ -3,7 +3,7 @@
 ESCO's occupations and skills in Brazilian Portuguese. Every concept is an ESCO v1.2.1 concept (its URI, its
 ISCO-08 group and its relations), and the Brazilian Portuguese labels are written by Cofferdam.
 
-Version 0.1.1 (2026-12-13). Licence CC BY 4.0 ([LICENSE](LICENSE)); credits in [NOTICE](NOTICE). Português:
+Version 0.1.2 (2026-12-13). Licence CC BY 4.0 ([LICENSE](LICENSE)); credits in [NOTICE](NOTICE). Português:
 [README.md](README.md).
 
 This is not an official classification. The European Commission, the ILO, IBGE and Brazil's Ministry of Labour
@@ -15,7 +15,7 @@ and Employment have not reviewed or endorsed it.
 |---|---|---|
 | `data/occupations_ptBR.csv` | 3,039 | ESCO's occupation columns, plus `preferredLabelPtBR`, `altLabelsPtBR`, `labelSourcePtBR`, `cbo2002Code`, `cbo2002Relation` |
 | `data/skills_ptBR.csv` | 13,939 | ESCO's skill columns, plus the three PtBR columns |
-| `data/labels_ptBR.csv` | 33,981 | one Brazilian label per row: concept, label, role, source, decision |
+| `data/labels_ptBR.csv` | 33,980 | one Brazilian label per row: concept, label, role, source, decision |
 | `data/ISCOGroups_ptBR.csv` | | ISCO-08 groups, with IBGE's COD 2010 name as the Brazilian label |
 | `data/skillGroups_ptBR.csv` | | ESCO's skill groups (European Portuguese, marked) |
 | `data/occupationSkillRelations_ptBR.csv`, `data/broaderRelations*_ptBR.csv`, `data/skillSkillRelations_ptBR.csv` | | ESCO's relations as they are, labels in Brazilian Portuguese |
@@ -24,11 +24,11 @@ ESCO's own columns (`preferredLabel`, `altLabels`, `description`, ...) keep ESCO
 
 ## Coverage
 
-- Occupations: 2,763 of 3,039 with a Brazilian preferred label (1,889 with the feminine
-  form), 3,174 alternative labels; the other 276 keep ESCO's European Portuguese label,
+- Occupations: 2,762 of 3,039 with a Brazilian preferred label (1,888 with the feminine
+  form), 3,174 alternative labels; the other 277 keep ESCO's European Portuguese label,
   marked `esco-pt-PT`.
-- Skills: 12,540 of 13,939 with a Brazilian preferred label, 11,940 alternative
-  labels; the other 1,399 keep ESCO's label.
+- Skills: 12,536 of 13,939 with a Brazilian preferred label, 11,940 alternative
+  labels; the other 1,403 keep ESCO's label.
 - 2,571 occupations carry a CBO 2002 code (the code only).
 
 ## How the labels were made
@@ -46,8 +46,9 @@ ESCO's own columns (`preferredLabel`, `altLabels`, `description`, ...) keep ESCO
    checks and the review agree (`decidedBy` says how).
 4. **Formal register.** Preferred labels use a formal register: Portuguese words, or loanwords Brazilian
    Portuguese writes as its own (manicure, marketing, software). Where a preferred label was untranslated market
-   jargon, a formal title takes its place and the market term stays as an alternative (108 concepts;
-   for example "Operador de câmbio", with "Trader de câmbio" as an alternative). In job postings in Brazil the
+   jargon, a formal title takes its place and the market term stays as an alternative (107 concepts;
+   for example "Instalador de sistemas de chuveiros automáticos de incêndio", with "Instalador de sprinklers" as an
+   alternative). In job postings in Brazil the
    formal title is the more frequent in four of six pairs measured.
 5. **Fallback.** A concept with no agreed preferred label keeps ESCO's European Portuguese label, marked
    `esco-pt-PT`, never a guessed one.
@@ -89,9 +90,9 @@ beside ESCO's own labels:
   64.5%. 58 COBRA labels equal one of these titles (text
   ESCO or IBGE's COD already gave the occupation).
 - On 294 current Brazilian job-ad titles (seen in at least 3 postings; the occupation
-  each names chosen by three model families), first place went from 53.1% to
-  58.2% (+5.1 points, +0.7 to +9.9); within the five,
-  89.5% before and after.
+  each names chosen by three model families), first place went from 54.1% to
+  58.2% (+4.1 points, 0.0 to +8.5); within the five,
+  from 89.5% to 89.1%.
 
 ## Columns added
 
@@ -123,5 +124,5 @@ through the process and ship in the next version ([CHANGELOG.md](CHANGELOG.md)).
 
 ## How to cite
 
-Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, version 0.1.1. CC BY 4.0. Built on ESCO
+Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, version 0.1.2. CC BY 4.0. Built on ESCO
 v1.2.1 by the European Commission.

@@ -3,7 +3,7 @@
 Ocupações e competências do ESCO em português do Brasil. Cada conceito é um conceito do ESCO v1.2.1 (com o seu
 URI, o seu grupo da ISCO-08 e as suas relações), e os rótulos em português do Brasil são escritos pela Cofferdam.
 
-Versão 0.1.1 (2026-12-13). Licença CC BY 4.0 ([LICENSE](LICENSE)); créditos em [NOTICE](NOTICE). English:
+Versão 0.1.2 (2026-12-13). Licença CC BY 4.0 ([LICENSE](LICENSE)); créditos em [NOTICE](NOTICE). English:
 [README.en.md](README.en.md).
 
 Não é uma classificação oficial. A Comissão Europeia, a OIT, o IBGE e o Ministério do Trabalho e Emprego não
@@ -15,7 +15,7 @@ revisaram nem endossaram este conjunto de dados.
 |---|---|---|
 | `data/occupations_ptBR.csv` | 3.039 | as colunas de ocupações do ESCO, mais `preferredLabelPtBR`, `altLabelsPtBR`, `labelSourcePtBR`, `cbo2002Code`, `cbo2002Relation` |
 | `data/skills_ptBR.csv` | 13.939 | as colunas de competências do ESCO, mais as três colunas PtBR |
-| `data/labels_ptBR.csv` | 33.981 | um rótulo brasileiro por linha: conceito, rótulo, papel, origem, decisão |
+| `data/labels_ptBR.csv` | 33.980 | um rótulo brasileiro por linha: conceito, rótulo, papel, origem, decisão |
 | `data/ISCOGroups_ptBR.csv` | | os grupos da ISCO-08, com o nome da COD 2010 do IBGE como rótulo brasileiro |
 | `data/skillGroups_ptBR.csv` | | os grupos de competências do ESCO (português europeu, marcado) |
 | `data/occupationSkillRelations_ptBR.csv`, `data/broaderRelations*_ptBR.csv`, `data/skillSkillRelations_ptBR.csv` | | as relações do ESCO como são, com os rótulos em português do Brasil |
@@ -25,11 +25,11 @@ português europeu.
 
 ## Cobertura
 
-- Ocupações: 2.763 de 3.039 com um rótulo preferido brasileiro (1.889 com a forma
-  feminina), 3.174 rótulos alternativos; as outras 276 mantêm o rótulo do ESCO em
+- Ocupações: 2.762 de 3.039 com um rótulo preferido brasileiro (1.888 com a forma
+  feminina), 3.174 rótulos alternativos; as outras 277 mantêm o rótulo do ESCO em
   português europeu, marcado `esco-pt-PT`.
-- Competências: 12.540 de 13.939 com um rótulo preferido brasileiro, 11.940
-  rótulos alternativos; as outras 1.399 mantêm o rótulo do ESCO.
+- Competências: 12.536 de 13.939 com um rótulo preferido brasileiro, 11.940
+  rótulos alternativos; as outras 1.403 mantêm o rótulo do ESCO.
 - 2.571 ocupações trazem um código da CBO 2002 (só o código).
 
 ## Como os rótulos foram feitos
@@ -49,7 +49,8 @@ português europeu.
 4. **Registro formal.** Os rótulos preferidos usam registro formal: palavras portuguesas ou empréstimos que o
    português do Brasil já escreve como seus (manicure, marketing, software). Onde o rótulo preferido era jargão de
    mercado sem tradução, um título formal assume o lugar e o termo de mercado fica como alternativo
-   (108 conceitos; por exemplo "Operador de câmbio", com "Trader de câmbio" como alternativo). Em
+   (107 conceitos; por exemplo "Instalador de sistemas de chuveiros automáticos de
+   incêndio", com "Instalador de sprinklers" como alternativo). Em
    vagas publicadas no Brasil, o título formal aparece mais vezes em quatro de seis pares medidos.
 5. **Reserva.** Um conceito sem rótulo preferido aprovado mantém o rótulo do ESCO em português europeu, marcado
    `esco-pt-PT`; nunca um rótulo adivinhado.
@@ -92,8 +93,8 @@ no ESCO), ao lado dos rótulos do próprio ESCO:
   COBRA são iguais a um desses títulos (texto que o ESCO ou a COD do IBGE já davam à ocupação).
 - Em 294 títulos atuais de vagas no Brasil (vistos em ao menos 3 anúncios; a ocupação
   que cada um nomeia escolhida por três famílias de modelos), o primeiro lugar certo passou de
-  53,1% para 58,2% (+5,1 pontos, de +0,7 a
-  +9,9); entre os cinco, 89,5% antes e depois.
+  54,1% para 58,2% (+4,1 pontos, de 0,0 a
+  +8,5); entre os cinco, de 89,5% para 89,1%.
 
 ## Colunas acrescentadas
 
@@ -125,5 +126,5 @@ passam pelo mesmo processo e saem na próxima versão ([CHANGELOG.md](CHANGELOG.
 
 ## Como citar
 
-Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, versão 0.1.1. CC BY 4.0. Construído sobre o
+Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, versão 0.1.2. CC BY 4.0. Construído sobre o
 ESCO v1.2.1 da Comissão Europeia.

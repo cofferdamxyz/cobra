@@ -196,8 +196,7 @@ http://data.europa.eu/esco/occupation/056f1849-7ff8-4d6f-9b8a-176a610bba44,occup
 http://data.europa.eu/esco/occupation/0599d0e7-398f-464b-97bb-427686f27d50,occupation,Instrutor de navegação marítima,preferred,cofferdam-generated:occupations,gates+astra
 http://data.europa.eu/esco/occupation/0599d0e7-398f-464b-97bb-427686f27d50,occupation,Instrutora de navegação marítima,feminine,cofferdam-generated:occupations,gates+astra
 http://data.europa.eu/esco/occupation/0599d0e7-398f-464b-97bb-427686f27d50,occupation,Instrutor náutico,alternative,cofferdam-generated:occupations,gates+astra
-http://data.europa.eu/esco/occupation/05a06850-d465-481e-9d68-792d4ad1da3e,occupation,Operador de câmbio,preferred,cofferdam-generated:formal-titles,gates+astra:formal
-http://data.europa.eu/esco/occupation/05a06850-d465-481e-9d68-792d4ad1da3e,occupation,Operadora de câmbio,feminine,cofferdam-generated:formal-titles,gates+astra:formal
+http://data.europa.eu/esco/occupation/05a06850-d465-481e-9d68-792d4ad1da3e,occupation,Operador no mercado de câmbios/Operadora no mercado de câmbios,preferred,esco-pt-PT,fallback:shared
 http://data.europa.eu/esco/occupation/05a06850-d465-481e-9d68-792d4ad1da3e,occupation,Trader de câmbio,alternative,cofferdam-generated:occupations,gates+astra:register
 http://data.europa.eu/esco/occupation/05a06850-d465-481e-9d68-792d4ad1da3e,occupation,Trader forex,alternative,cofferdam-generated:occupations,gates+astra
 http://data.europa.eu/esco/occupation/05a06850-d465-481e-9d68-792d4ad1da3e,occupation,Operador de mercado de câmbio,alternative,cofferdam-generated:occupations,gates+astra
@@ -15363,7 +15362,7 @@ http://data.europa.eu/esco/skill/47d2f266-aaf2-4852-9c66-607e76b1fa8b,skill,dete
 http://data.europa.eu/esco/skill/47d2f266-aaf2-4852-9c66-607e76b1fa8b,skill,reportar defeitos em produtos,alternative,cofferdam-generated:earlier-run,gates+qwen
 http://data.europa.eu/esco/skill/47d46a55-cfe2-4f6c-b1b2-c9a462b798c4,skill,revestir o interior de pneus,preferred,cofferdam-generated:skills,gates+qwen
 http://data.europa.eu/esco/skill/47d46a55-cfe2-4f6c-b1b2-c9a462b798c4,skill,aplicar cola de borracha no interior do pneu,alternative,cofferdam-generated:earlier-run,gates+qwen
-http://data.europa.eu/esco/skill/47d491a9-f7c0-4b13-a10f-983d3aa0113e,skill,engenharia de segurança,preferred,cofferdam-generated:skills,astra
+http://data.europa.eu/esco/skill/47d491a9-f7c0-4b13-a10f-983d3aa0113e,skill,engenharia da segurança,preferred,esco-pt-PT,fallback:shared
 http://data.europa.eu/esco/skill/47e2bb45-6f0b-4122-b57c-a5224c212463,skill,análise documental forense,preferred,cofferdam-generated:earlier-run,gates+qwen:promoted
 http://data.europa.eu/esco/skill/47e349cb-b0a8-4877-b368-c30a2ee4668b,skill,pedras preciosas,preferred,cofferdam-generated:skills,gates+qwen:promoted
 http://data.europa.eu/esco/skill/47e63bf1-4208-440d-8471-84ff44fb84ba,skill,efetuar manutenção de rotina de máquinas de corte de madeira,preferred,cofferdam-generated:skills,gates+qwen
@@ -21659,7 +21658,7 @@ http://data.europa.eu/esco/skill/852e680d-917a-4beb-97b8-fa51560ad247,skill,comp
 http://data.europa.eu/esco/skill/852e680d-917a-4beb-97b8-fa51560ad247,skill,conferência de carga com romaneio,alternative,cofferdam-generated:skills,gates+qwen
 http://data.europa.eu/esco/skill/852e6830-f87c-4f35-b6d3-6aee31dc518c,skill,realizar exame físico em situações de emergência,preferred,cofferdam-generated:skills,gates+qwen
 http://data.europa.eu/esco/skill/8530bc53-aa57-41dc-9034-f1a7fa5e3881,skill,registrar correspondência,preferred,cofferdam-generated:skills,astra
-http://data.europa.eu/esco/skill/8541f3ae-b599-4ffe-8603-e66dc0ee97dc,skill,operar manipulador telescópico,preferred,cofferdam-generated:skills,astra
+http://data.europa.eu/esco/skill/8541f3ae-b599-4ffe-8603-e66dc0ee97dc,skill,utilizar gruas telescópicas,preferred,esco-pt-PT,fallback:shared
 http://data.europa.eu/esco/skill/85421157-a618-4e57-9e9a-c8377b916d46,skill,transferir sabão,preferred,cofferdam-generated:skills,astra
 http://data.europa.eu/esco/skill/85421157-a618-4e57-9e9a-c8377b916d46,skill,passar sabão para os rolos,alternative,cofferdam-generated:earlier-run,gates+qwen
 http://data.europa.eu/esco/skill/8542b62b-18b1-4c7f-9d4e-e717c10fbd72,skill,produzir designs têxteis,preferred,cofferdam-generated:skills,gates+qwen
@@ -25991,7 +25990,7 @@ http://data.europa.eu/esco/skill/b1359d89-c691-442f-ab75-792a67dcbcc9,skill,arqu
 http://data.europa.eu/esco/skill/b139df40-346e-46d8-9d84-ef39e2ac979b,skill,preparar cilindros de gás comprimido,preferred,cofferdam-generated:skills,astra
 http://data.europa.eu/esco/skill/b13e0689-636d-42d0-86c3-df9d6f85a882,skill,gerir sistemas de gestão ambiental,preferred,cofferdam-generated:skills,gates+qwen
 http://data.europa.eu/esco/skill/b13e0689-636d-42d0-86c3-df9d6f85a882,skill,implementar sistemas de gestão ambiental,alternative,cofferdam-generated:earlier-run,gates+qwen
-http://data.europa.eu/esco/skill/b141628b-f95c-43b2-ab91-7dfaeabd36fa,skill,operar equipamentos de destilação,preferred,cofferdam-generated:skills,astra
+http://data.europa.eu/esco/skill/b141628b-f95c-43b2-ab91-7dfaeabd36fa,skill,utilizar equipamento de destilação,preferred,esco-pt-PT,fallback:shared
 http://data.europa.eu/esco/skill/b141628b-f95c-43b2-ab91-7dfaeabd36fa,skill,operar colunas de destilação,alternative,cofferdam-generated:earlier-run,gates+qwen
 http://data.europa.eu/esco/skill/b148e41b-f0f0-4544-9104-2bd26a91eb6d,skill,uso de lubrificantes em pó para forja,preferred,cofferdam-generated:skills,gates+qwen:promoted
 http://data.europa.eu/esco/skill/b157439a-3b5f-4024-8b58-5b3b0182fb0e,skill,ciências do trabalho,preferred,esco-pt-PT,fallback
@@ -28408,7 +28407,7 @@ http://data.europa.eu/esco/skill/c8fa4313-80b0-4f37-8b1b-1739707bc362,skill,ensi
 http://data.europa.eu/esco/skill/c8fa4313-80b0-4f37-8b1b-1739707bc362,skill,ensinar habilidades digitais,alternative,cofferdam-generated:earlier-run,gates+qwen
 http://data.europa.eu/esco/skill/c8fac70a-68a1-483b-a6d5-701aee4220fb,skill,coordenar pedidos de vários fornecedores,preferred,cofferdam-generated:skills,gates+qwen
 http://data.europa.eu/esco/skill/c900bdb8-0ed1-4d39-80f8-6e0a05a575f4,skill,trabalhar com serviços eletrônicos disponíveis aos cidadãos,preferred,cofferdam-generated:skills,gates+qwen
-http://data.europa.eu/esco/skill/c9026b8f-7c5c-44b4-9e59-ae1e72fb29c0,skill,produtos de madeira,preferred,cofferdam-generated:skills,astra
+http://data.europa.eu/esco/skill/c9026b8f-7c5c-44b4-9e59-ae1e72fb29c0,skill,produtos em madeira,preferred,esco-pt-PT,fallback:shared
 http://data.europa.eu/esco/skill/c902a799-6b8a-4dca-87dd-be0b9b0c9c7c,skill,realizar experimentos científicos no espaço,preferred,cofferdam-generated:skills,astra
 http://data.europa.eu/esco/skill/c904a021-876c-47cb-8e52-da2d1e45374f,skill,redigir laudos radiológicos,preferred,cofferdam-generated:skills,gates+qwen:promoted
 http://data.europa.eu/esco/skill/c904a021-876c-47cb-8e52-da2d1e45374f,skill,elaboração de laudos de exames radiológicos,alternative,cofferdam-generated:skills,gates+qwen
