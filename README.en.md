@@ -1,13 +1,35 @@
 # COBRA: Cofferdam Occupations Brazil
 
+<img src="assets/png/cobra-emblem.png" width="120" alt="COBRA logo: a green snake coiled like a C, smoking a pipe, on a yellow patch with a red border and a blue band reading COBRA">
+
 ESCO's occupations and skills in Brazilian Portuguese. Every concept is an ESCO v1.2.1 concept (its URI, its
 ISCO-08 group and its relations), and the Brazilian Portuguese labels are written by Cofferdam.
 
-Version 0.2.0 (2026-12-13). Licence CC BY 4.0 ([LICENSE](LICENSE)); credits in [NOTICE](NOTICE). Português:
+Version 0.3.0 (2026-12-13). Licence CC BY 4.0 ([LICENSE](LICENSE)); credits in [NOTICE](NOTICE). Português:
 [README.md](README.md).
 
 This is not an official classification. The European Commission, the ILO, IBGE and Brazil's Ministry of Labour
 and Employment have not reviewed or endorsed it.
+
+## Why COBRA
+
+People who look for work or hire in Brazil write in Brazilian Portuguese, but the international standard of
+occupations and skills does not speak it: the European Commission's ESCO has European Portuguese labels, and CBO
+2002, Brazil's official classification, has its own structure, without ESCO's skills pillar. A Brazilian CV or job ad
+had no open vocabulary to bring it to the standard the rest of the world uses.
+
+COBRA is that vocabulary: ESCO's 3,039 occupations and 13,939 skills with labels in the Portuguese
+Brazil writes, open under CC BY 4.0 for job boards, HR software, research and government. The name honours the
+Brazilian Expeditionary Force, the FEB, whose smoking snake recalls that what people said was unlikely happened
+([About the name](#about-the-name)).
+
+## In Cofferdam
+
+COBRA is the Brazilian vocabulary of Cofferdam's work engine. When someone describes their job or a skill in their
+own words, in a CV or a job ad, the engine searches COBRA's labels beside ESCO's and reaches the ESCO occupation or
+skill the phrase names. That is what matches a worker to jobs, and a company to people, by what they do rather than
+by the words each one chose. Corrections people make in Cofferdam go through the same process and ship in the next
+versions.
 
 ## What is in it
 
@@ -15,7 +37,7 @@ and Employment have not reviewed or endorsed it.
 |---|---|---|
 | `data/occupations_ptBR.csv` | 3,039 | ESCO's occupation columns, plus `preferredLabelPtBR`, `altLabelsPtBR`, `labelSourcePtBR`, `cbo2002Code`, `cbo2002Relation` |
 | `data/skills_ptBR.csv` | 13,939 | ESCO's skill columns, plus the three PtBR columns |
-| `data/labels_ptBR.csv` | 49,885 | one Brazilian label per row: concept, label, role, source, decision |
+| `data/labels_ptBR.csv` | 45,057 | one Brazilian label per row: concept, label, role, source, decision |
 | `data/ISCOGroups_ptBR.csv` | | ISCO-08 groups, with IBGE's COD 2010 name as the Brazilian label |
 | `data/skillGroups_ptBR.csv` | 640 | ESCO's skill groups, plus the three PtBR columns |
 | `data/occupationSkillRelations_ptBR.csv`, `data/broaderRelations*_ptBR.csv`, `data/skillSkillRelations_ptBR.csv` | | ESCO's relations as they are, labels in Brazilian Portuguese |
@@ -24,10 +46,10 @@ ESCO's own columns (`preferredLabel`, `altLabels`, `description`, ...) keep ESCO
 
 ## Coverage
 
-- Occupations: 2,921 of 3,039 with a Brazilian preferred label (1,930 with the feminine
-  form), 16,756 alternative labels; the other 118 keep ESCO's European Portuguese label,
+- Occupations: 2,920 of 3,039 with a Brazilian preferred label (1,942 with the feminine
+  form), 11,917 alternative labels; the other 119 keep ESCO's European Portuguese label,
   marked `esco-pt-PT`.
-- Skills: 13,666 of 13,939 with a Brazilian preferred label, 13,022 alternative
+- Skills: 13,666 of 13,939 with a Brazilian preferred label, 13,021 alternative
   labels; the other 273 keep ESCO's label.
 - Skill groups: 634 of 640 with a Brazilian name; the other 6 keep ESCO's.
 - 2,571 occupations carry a CBO 2002 code (the code only).
@@ -53,12 +75,18 @@ ESCO's own columns (`preferredLabel`, `altLabels`, `description`, ...) keep ESCO
    formal title is the more frequent in four of six pairs measured.
 5. **More titles.** Job ads and CVs in Brazil name an occupation in more ways than the first pass wrote. A second
    pass showed the generator the titles already listed and asked for others ads and CVs use ("Auxiliar de ...",
-   "Ajudante de ...", "Encarregado de ...", short forms, market terms); they go through the same checks, and a
-   title stays when Qwen keeps it or, where Qwen would drop it, GPT Astra 6.3 keeps it (13,481 titles).
+   "Ajudante de ...", "Encarregado de ...", short forms, market terms); they go through the same checks, an open
+   model (Qwen3 32B) and a strict formal review by GPT Astra 6.3, which decides every title it read
+   (8,560 titles).
 6. **Second attempt.** A concept with no agreed preferred label got a second request naming the labels not
-   accepted, with the same checks and reviews (1,296 concepts gained a Brazilian label this way). The
+   accepted, with the same checks and reviews (1,264 concepts gained a Brazilian label this way). The
    skill groups' names follow the same path, from ESCO's own text only, reviewed by GPT Astra 6.3.
-7. **Fallback.** A concept with no agreed preferred label keeps ESCO's European Portuguese label, marked
+7. **Market titles.** Titles current Brazilian job ads use (seen in at least three postings) became alternative
+   labels where three model families named the same ESCO occupation, the checks passed, a rule-based clean-up
+   (case, unknown words, missing prepositions) accepted them and a strict formal review by GPT Astra 6.3 kept them
+   (59 titles; `job-ad-titles`). Only the title goes in, never an ad's text, employer, place or link, and none of the test's
+   titles below is among them.
+8. **Fallback.** A concept with no agreed preferred label keeps ESCO's European Portuguese label, marked
    `esco-pt-PT`, never a guessed one.
 
 ## Quality
@@ -82,11 +110,27 @@ fixes (double labels held, formal titles) and 0.2.0's additions (more titles, se
 which no human read has reviewed yet.
 
 Measured against Brazil's CBO 2002 titles as an outside reference (the generator never saw one; exact match with
-case and accents folded): 3.3% of the Brazilian occupation labels are a CBO
+case and accents folded): 3.9% of the Brazilian occupation labels are a CBO
 title (5.2% of ESCO's European Portuguese labels),
-82.4% of those of a CBO occupation in the same ISCO-08 unit group
-(76.1% for ESCO's); 437 labels that are none of
+83.8% of those of a CBO occupation in the same ISCO-08 unit group
+(76.1% for ESCO's); 381 labels that are none of
 ESCO's are CBO titles.
+
+A second sample, of 300 labels added in versions 0.2.0 and 0.3.0, was read by the same team under the same strict
+formal register:
+
+| addition | rows | right | unsure | wrong | wrong, 95% interval |
+|---|---|---|---|---|---|
+| more occupation titles | 60 | 42 | 11 | 7 | 5.8% to 22.2% |
+| market titles | 60 | 23 | 9 | 28 | 34.6% to 59.1% |
+| second attempt, occupations | 60 | 43 | 8 | 9 | 8.1% to 26.1% |
+| second attempt, skills | 60 | 45 | 11 | 4 | 2.6% to 15.9% |
+| skill groups | 60 | 54 | 3 | 3 | 1.7% to 13.7% |
+
+Labels the team found wrong or unsure were corrected to the formal label it gave, or removed (source
+`team-review`); market titles then went through a rule-based clean-up (case, unknown words, missing prepositions)
+and a strict formal review by GPT Astra 6.3, and the more titles that only Qwen had kept were reviewed again by
+GPT Astra 6.3.
 
 ### As a search layer
 
@@ -94,9 +138,9 @@ COBRA's occupation labels were added to the index of Cofferdam's retriever (Embe
 beside ESCO's own labels, and tested on 395 current Brazilian job-ad titles (seen in at least
 3 postings), searched with phrases taken from COBRA's labels and with the most posted titles, so
 neither CBO nor COBRA chose the test's wording; the occupation each title names was chosen by three model families.
-The right ISCO-08 unit group ranked first: 58.7% with ESCO's labels alone, 64.3% with COBRA's
-(+5.6 points, 95% interval +0.8 to +10.6); with CBO's own titles added the same way,
-62.3% (COBRA +2.0 points, -2.8 to +6.8).
+The right ISCO-08 unit group ranked first: 58.7% with ESCO's labels alone, 65.1% with COBRA's
+(+6.3 points, 95% interval +1.5 to +11.1); with CBO's own titles added the same way,
+62.3% (COBRA +2.8 points, -1.8 to +7.3). 121 of the 395 titles are, word for word, one of COBRA's labels (CBO's titles: 111), partly because the searches started from COBRA's labels; on the other 274, COBRA's gain is +1.8 points (-4.0 to +7.7).
 
 ## Columns added
 
@@ -112,7 +156,8 @@ The right ISCO-08 unit group ranked first: 58.7% with ESCO's labels alone, 64.3%
 - In `labels_ptBR.csv`, `role` is `preferred`, `feminine` or `alternative`; `decidedBy` says who agreed:
   `gates+astra`, `gates+qwen` or `astra`, with `:promoted` when a kept alternative took the preferred place,
   `:formal` for a formal title and `:register` for the market term it replaced; `fallback` marks ESCO's label
-  kept as the fallback, `:retry` the second attempt. The passes: `occupations`, `skills`, `feminine-forms`,
+  kept as the fallback, `:retry` the second attempt, `panel:3of3+astra` a market title, `team-review` a correction
+  by the reviewing team. The passes: `occupations`, `skills`, `feminine-forms`,
   `formal-titles`, `more-titles`, `occupations-retry`, `skills-retry`, `skill-groups` and `earlier-run` (an
   earlier run of the same generator). Skill groups have `conceptType` `skillgroup`.
 
@@ -128,7 +173,15 @@ The right ISCO-08 unit group ranked first: 58.7% with ESCO's labels alone, 64.3%
 Found an error? Open an issue with the concept's URI and the label. No label is edited by hand: corrections go
 through the process and ship in the next version ([CHANGELOG.md](CHANGELOG.md)).
 
+## About the name
+
+COBRA honours the Brazilian Expeditionary Force (FEB). In 1943 Brazilians said a snake would sooner smoke a pipe
+than the FEB go to war; the FEB went, and its soldiers, the *pracinhas*, took the smoking snake as their symbol and
+"A cobra vai fumar!" ("The snake will smoke!") as their motto. The logo takes the colours and the smoking snake of
+the FEB's patch in recognition of the pracinhas. It is not the military insignia and has no tie to the Brazilian
+Army. The files and how to use them are in [assets](assets/README.md).
+
 ## How to cite
 
-Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, version 0.2.0. CC BY 4.0. Built on ESCO
+Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, version 0.3.0. CC BY 4.0. Built on ESCO
 v1.2.1 by the European Commission.

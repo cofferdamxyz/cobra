@@ -361,7 +361,7 @@ http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,0613,desenvolvimento e análise de software e aplicativos,,cofferdam-generated:skill-groups
 SkillGroup,http://data.europa.eu/esco/isced-f/0619,programas de tecnologias da informação e comunicação (tic) não classificados noutras áreas,,,released,2023-10-20T10:01:42.693Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
-http://data.europa.eu/esco/concept-scheme/isced-f",,0619,tecnologias da informação e comunicação (tic) não classificadas em outras áreas,,cofferdam-generated:skill-groups
+http://data.europa.eu/esco/concept-scheme/isced-f",,0619,tecnologias da informação e comunicação (TIC) não classificadas em outras áreas,,team-review
 SkillGroup,http://data.europa.eu/esco/isced-f/068,programas e qualificações interdisciplinares que envolvem as tecnologias da informação e da comunicação (tic),,,released,2023-07-06T09:54:36.209Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,068,programas e qualificações interdisciplinares que envolvem as tecnologias da informação e da comunicação (tic),,cofferdam-generated:skill-groups
@@ -382,7 +382,7 @@ http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,071,engenharia e profissões correlatas,,cofferdam-generated:skill-groups
 SkillGroup,http://data.europa.eu/esco/isced-f/0710,engenharia e tecnologias afins sem definição precisa,,,released,2024-01-29T16:12:44.504Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
-http://data.europa.eu/esco/concept-scheme/isced-f",,0710,engenharia e tecnologias afins sem definição precisa,,cofferdam-generated:skill-groups
+http://data.europa.eu/esco/concept-scheme/isced-f",,0710,engenharia e profissões correlatas sem definição precisa,,team-review
 SkillGroup,http://data.europa.eu/esco/isced-f/0711,engenharia química e de processos,,,released,2024-01-29T17:05:57.588Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,0711,engenharia química e de processos,,cofferdam-generated:skill-groups
@@ -445,7 +445,7 @@ http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,0788,"programas e qualificações interdisciplinares que envolvem engenharia, manufatura e construção",,cofferdam-generated:skill-groups
 SkillGroup,http://data.europa.eu/esco/isced-f/079,"programas de engenharia, indústrias transformadoras e construção não classificados noutras áreas",,,released,2022-01-13T15:04:52.225Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
-http://data.europa.eu/esco/concept-scheme/isced-f",,079,"engenharia, indústria e construção não classificados em outras áreas",,cofferdam-generated:skill-groups
+http://data.europa.eu/esco/concept-scheme/isced-f",,079,"engenharia, produção e construção não classificadas em outras áreas",,team-review
 SkillGroup,http://data.europa.eu/esco/isced-f/0799,"programas de engenharia, indústrias transformadoras e construção não classificados noutras áreas",,,released,2023-10-30T09:59:05.5Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,0799,"programas de engenharia, indústrias transformadoras e construção não classificados noutras áreas",,esco-pt-PT
@@ -556,7 +556,7 @@ http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,0922,serviços de apoio a crianças e jovens,cuidados infantis e serviços para jovens,cofferdam-generated:skill-groups
 SkillGroup,http://data.europa.eu/esco/isced-f/0923,trabalho social e aconselhamento,,,released,2023-06-30T14:28:45.421Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
-http://data.europa.eu/esco/concept-scheme/isced-f",,0923,trabalho social e aconselhamento,,cofferdam-generated:skill-groups
+http://data.europa.eu/esco/concept-scheme/isced-f",,0923,serviço social e aconselhamento,,team-review
 SkillGroup,http://data.europa.eu/esco/isced-f/0929,programas de proteção social não classificados noutras áreas,,,released,,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,0929,programas de proteção social não classificados em outras áreas,,cofferdam-generated:skill-groups
@@ -635,7 +635,7 @@ http://data.europa.eu/esco/concept-scheme/isced-f",,1032,proteção de pessoas e
 proteção de pessoas e propriedades",cofferdam-generated:skill-groups
 SkillGroup,http://data.europa.eu/esco/isced-f/1039,programas de serviços de segurança não classificados noutras áreas,,,released,2023-07-05T13:04:06.443Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
-http://data.europa.eu/esco/concept-scheme/isced-f",,1039,serviços de segurança não classificados em outros lugares,,cofferdam-generated:skill-groups
+http://data.europa.eu/esco/concept-scheme/isced-f",,1039,serviços de segurança não classificados em outras áreas,,team-review
 SkillGroup,http://data.europa.eu/esco/isced-f/104,serviços de transporte,,,released,2023-07-05T15:11:58.866Z,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy
 http://data.europa.eu/esco/concept-scheme/isced-f",,104,serviços de transporte,,cofferdam-generated:skill-groups
@@ -693,8 +693,8 @@ http://data.europa.eu/esco/concept-scheme/skills-hierarchy",,S3.3,proteger e faz
 SkillGroup,http://data.europa.eu/esco/skill/04a13491-b58c-4d33-8b59-8fad0d55fe9e,aptidões e competências transversais,,,released,,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy",,T,aptidões e competências transversais,competências transversais,cofferdam-generated:skill-groups
 SkillGroup,http://data.europa.eu/esco/skill/062a9fde-cd91-44f9-9a2f-9e2bc3b281fd,prestar aconselhamento sobre questões ambientais,,,released,2023-06-20T14:35:24.12Z,,"http://data.europa.eu/esco/concept-scheme/skills
-http://data.europa.eu/esco/concept-scheme/skills-hierarchy",,S1.5.5,prestar aconselhamento sobre questões ambientais,"assessoramento em questões ambientais
-consultoria em questões ambientais",cofferdam-generated:skill-groups
+http://data.europa.eu/esco/concept-scheme/skills-hierarchy",,S1.5.5,prestar consultoria sobre questões ambientais,"assessoramento em questões ambientais
+consultoria em questões ambientais",team-review
 SkillGroup,http://data.europa.eu/esco/skill/06769591-b8cf-46b2-b1d3-6602b1cf440e,operar máquinas de transformação de madeira e fabrico de papel,,,released,,,"http://data.europa.eu/esco/concept-scheme/skills
 http://data.europa.eu/esco/concept-scheme/skills-hierarchy",,S8.4.6,operar máquinas de transformação de madeira e fabricação de papel,operar maquinário de processamento de madeira e produção de papel,cofferdam-generated:skill-groups
 SkillGroup,http://data.europa.eu/esco/skill/06fdd94c-292d-49e3-9c78-bbcbc2088232,fazer a manutenção de registos operacionais,,,released,2023-11-06T15:22:30.261Z,,"http://data.europa.eu/esco/concept-scheme/skills

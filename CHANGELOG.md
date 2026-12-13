@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (2026-12-13)
+
+- Market titles: titles current Brazilian job ads use, as alternative labels where three model families
+  named the same occupation and the checks passed. The logo, an homage to the FEB's smoking snake,
+  and an About the name section.
+
 ## 0.2.0 (2026-12-13)
 
 - More Brazilian titles for occupations, as job ads and CVs write them (a second pass, checked and
@@ -23,8 +29,8 @@
 First release.
 
 - ESCO v1.2.1's 3,039 occupations and 13,939 skills with Brazilian Portuguese labels:
-  2,921 occupations and 13,666 skills with a Brazilian preferred label, the rest marked
+  2,920 occupations and 13,666 skills with a Brazilian preferred label, the rest marked
   `esco-pt-PT`.
-- Feminine forms for 1,930 occupations; formal titles for 107 concepts, market terms kept as
+- Feminine forms for 1,942 occupations; formal titles for 107 concepts, market terms kept as
   alternatives.
 - CBO 2002 codes for 2,571 occupations, codes only.
