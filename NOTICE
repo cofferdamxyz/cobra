@@ -1,0 +1,37 @@
+Attribution for this dataset
+
+Repeat this notice wherever the data is published or redistributed.
+
+Cofferdam
+
+The Brazilian Portuguese labels (the PtBR columns and labels_ptBR.csv) were written by Cofferdam Inc.'s
+pipeline: open models proposed them from ESCO's own text and IBGE's group names, automatic checks and a vector
+check gated them, and a model review decided which are kept. Labels with the source esco-pt-PT are ESCO's
+European Portuguese, kept where no Brazilian label passed.
+
+ESCO
+
+This publication uses the ESCO classification of the European Commission.
+
+It is a modified and adapted version of ESCO v1.2.1 (Portuguese): Brazilian Portuguese labels and a
+cross-reference to CBO 2002 codes were added, the labels in the relation files were replaced by the Brazilian
+ones, and the ISCO-08 group descriptions were left out. The European Commission has not reviewed or endorsed
+these changes. ESCO is published under the Commission's reuse decision 2011/833/EU and CC BY 4.0.
+
+ISCO-08
+
+The ISCO-08 codes and group titles are from the International Standard Classification of Occupations.
+Copyright (c) 2012 International Labour Organization. Only codes and group titles are used, never the group
+definitions.
+
+IBGE
+
+The Brazilian names of the ISCO-08 groups (ISCOGroups_ptBR.csv, source ibge-cod-2010) are from the
+Classificação de Ocupações para Pesquisas Domiciliares (COD 2010) of the Instituto Brasileiro de Geografia e
+Estatística (IBGE), printed there in capitals and given here in sentence case.
+
+CBO 2002
+
+Brazil's Classificação Brasileira de Ocupações (CBO 2002), of the Ministério do Trabalho e Emprego, was used as a
+reference only: to measure the labels and to link each ESCO occupation to a CBO 2002 code (cbo2002Code,
+cbo2002Relation). No CBO title, synonym or description is included.
