@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-13)
+
+- The README states COBRA's labels measured as a search layer ("As a search layer"). The data is
+  unchanged.
+
 ## 0.1.0 (2026-12-13)
 
 First release.

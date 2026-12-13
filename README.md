@@ -3,7 +3,7 @@
 Ocupações e competências do ESCO em português do Brasil. Cada conceito é um conceito do ESCO v1.2.1 (com o seu
 URI, o seu grupo da ISCO-08 e as suas relações), e os rótulos em português do Brasil são escritos pela Cofferdam.
 
-Versão 0.1.0 (2026-12-13). Licença CC BY 4.0 ([LICENSE](LICENSE)); créditos em [NOTICE](NOTICE). English:
+Versão 0.1.1 (2026-12-13). Licença CC BY 4.0 ([LICENSE](LICENSE)); créditos em [NOTICE](NOTICE). English:
 [README.en.md](README.en.md).
 
 Não é uma classificação oficial. A Comissão Europeia, a OIT, o IBGE e o Ministério do Trabalho e Emprego não
@@ -80,6 +80,21 @@ deles são títulos de uma ocupação da CBO do mesmo grupo de base da ISCO-08 (
 para o ESCO);
 277 rótulos que não estão no ESCO são títulos da CBO.
 
+### Como camada de busca
+
+Os rótulos brasileiros do COBRA foram acrescentados ao índice do buscador da Cofferdam (EmbeddingGemma 2 ajustado
+no ESCO), ao lado dos rótulos do próprio ESCO:
+
+- Em 1.488 sinônimos da CBO 2002 deixados de fora de toda escolha, o grupo de base da ISCO-08 certo em
+  primeiro lugar passou de 33,4% para 36,8% (+3,4 pontos,
+  intervalo de 95% de +1,7 a +5,1), e entre os cinco primeiros de
+  61,8% para 64,5%. 58 rótulos do
+  COBRA são iguais a um desses títulos (texto que o ESCO ou a COD do IBGE já davam à ocupação).
+- Em 294 títulos atuais de vagas no Brasil (vistos em ao menos 3 anúncios; a ocupação
+  que cada um nomeia escolhida por três famílias de modelos), o primeiro lugar certo passou de
+  53,1% para 58,2% (+5,1 pontos, de +0,7 a
+  +9,9); entre os cinco, 89,5% antes e depois.
+
 ## Colunas acrescentadas
 
 - `preferredLabelPtBR`: o rótulo preferido brasileiro; para uma ocupação, "masculino/feminino" quando diferem,
@@ -110,5 +125,5 @@ passam pelo mesmo processo e saem na próxima versão ([CHANGELOG.md](CHANGELOG.
 
 ## Como citar
 
-Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, versão 0.1.0. CC BY 4.0. Construído sobre o
+Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, versão 0.1.1. CC BY 4.0. Construído sobre o
 ESCO v1.2.1 da Comissão Europeia.

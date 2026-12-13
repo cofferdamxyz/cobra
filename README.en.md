@@ -3,7 +3,7 @@
 ESCO's occupations and skills in Brazilian Portuguese. Every concept is an ESCO v1.2.1 concept (its URI, its
 ISCO-08 group and its relations), and the Brazilian Portuguese labels are written by Cofferdam.
 
-Version 0.1.0 (2026-12-13). Licence CC BY 4.0 ([LICENSE](LICENSE)); credits in [NOTICE](NOTICE). Português:
+Version 0.1.1 (2026-12-13). Licence CC BY 4.0 ([LICENSE](LICENSE)); credits in [NOTICE](NOTICE). Português:
 [README.md](README.md).
 
 This is not an official classification. The European Commission, the ILO, IBGE and Brazil's Ministry of Labour
@@ -78,6 +78,21 @@ title (5.2% of ESCO's European Portuguese labels),
 (76.1% for ESCO's); 277 labels that are none of
 ESCO's are CBO titles.
 
+### As a search layer
+
+COBRA's Brazilian labels were added to the index of Cofferdam's retriever (EmbeddingGemma 2 fine-tuned on ESCO),
+beside ESCO's own labels:
+
+- On 1,488 CBO 2002 synonyms held out from every choice, the right ISCO-08 unit group ranked first went
+  from 33.4% to 36.8% (+3.4 points, 95% interval
+  +1.7 to +5.1), and within the first five from 61.8% to
+  64.5%. 58 COBRA labels equal one of these titles (text
+  ESCO or IBGE's COD already gave the occupation).
+- On 294 current Brazilian job-ad titles (seen in at least 3 postings; the occupation
+  each names chosen by three model families), first place went from 53.1% to
+  58.2% (+5.1 points, +0.7 to +9.9); within the five,
+  89.5% before and after.
+
 ## Columns added
 
 - `preferredLabelPtBR`: the Brazilian preferred label; for an occupation "masculine/feminine" when they differ,
@@ -108,5 +123,5 @@ through the process and ship in the next version ([CHANGELOG.md](CHANGELOG.md)).
 
 ## How to cite
 
-Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, version 0.1.0. CC BY 4.0. Built on ESCO
+Cofferdam Inc. (2026). COBRA: Cofferdam Occupations Brazil, version 0.1.1. CC BY 4.0. Built on ESCO
 v1.2.1 by the European Commission.
